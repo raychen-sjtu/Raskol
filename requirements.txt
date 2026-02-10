@@ -1,0 +1,5 @@
+# raskol
+rich>=13.0.0
+streamlit>=1.28.0
+# 可选：align 用 Ollama/OpenAI 时可装
+# httpx>=0.24.0
