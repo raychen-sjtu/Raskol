@@ -16,14 +16,14 @@ from modules.catalog import canonicalize, load_catalog, validate_catalog
 
 SOURCE_DIR = ROOT / ".cache" / "sources-zh"
 OUTPUT_DIR = ROOT / "library"
-BUNDLE_PATH = OUTPUT_DIR / "raskol-dostoevsky-zh-5.zip"
+BUNDLE_PATH = OUTPUT_DIR / "陀氏轻读-中文五部经典.zip"
 
 
 def reader_header(book: dict) -> str:
     source = book["source"]
     return "\n".join(
         [
-            "RASKOL 中文人名统一阅读版",
+            "陀氏轻读 · RASKOL 中文人名统一阅读版",
             f"《{book['title_zh']}》 / {book['title']}",
             "费奥多尔·陀思妥耶夫斯基",
             f"{source['translator']} 译",
@@ -79,7 +79,7 @@ def build_bundle(catalog: dict) -> dict | None:
         for index, (book, path) in enumerate(files, start=1):
             bundle.write(
                 path,
-                arcname=f"{index:02d}-《{book['title_zh']}》-Raskol中文阅读版.txt",
+                arcname=f"{index:02d}-《{book['title_zh']}》-陀氏轻读版.txt",
             )
     raw = BUNDLE_PATH.read_bytes()
     return {

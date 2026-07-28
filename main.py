@@ -26,7 +26,7 @@ def main() -> None:
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
 
-    output = args.output or args.input.with_name(f"{args.input.stem}-raskol.txt")
+    output = args.output or args.input.with_name(f"{args.input.stem}-陀氏轻读版.txt")
     cleaned, stats = canonicalize(read_text(args.input), get_book(args.book, catalog))
     output.write_text(cleaned, encoding="utf-8")
     print(f"{output} — {sum(stats.values()):,} name mentions")

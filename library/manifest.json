@@ -9,11 +9,11 @@
       "output": "library/zh/crime-and-punishment.txt",
       "translator": "岳麟",
       "language": "简体中文",
-      "bytes": 1192912,
-      "characters": 404341,
+      "bytes": 1192928,
+      "characters": 404348,
       "name_mentions": 3102,
       "entities_matched": 9,
-      "sha256": "cf5effd4490187db334123bdaa921abd8e4a3b4768a4371e6e9ddd34d96cd7b5",
+      "sha256": "5e7b6bc17102088875974eb027a494ca479df3c1fb3dbf6fa1aa94535b4eae16",
       "source_sha256": "43466e0624c79d99b0475433071dfa1c2a047f22b5dcdba7892a31e847063a97"
     },
     {
@@ -23,11 +23,11 @@
       "output": "library/zh/brothers-karamazov.txt",
       "translator": "荣如德",
       "language": "简体中文",
-      "bytes": 2037999,
-      "characters": 690319,
+      "bytes": 2038015,
+      "characters": 690326,
       "name_mentions": 5818,
       "entities_matched": 9,
-      "sha256": "625194b1d740a30b8cf7edff3670ece462b79e8e8c4557641f43fe2e5e73d943",
+      "sha256": "186df929ec242d88f328ea8292bbca0a966aae92b741009af67d0f6e26fca57d",
       "source_sha256": "34fc1ad5fb4544bb22cc9a357500a993e05eb2000bc22ff985ad9a27fc858198"
     },
     {
@@ -37,11 +37,11 @@
       "output": "library/zh/the-idiot.txt",
       "translator": "荣如德",
       "language": "简体中文",
-      "bytes": 1458666,
-      "characters": 494612,
+      "bytes": 1458682,
+      "characters": 494619,
       "name_mentions": 3152,
       "entities_matched": 9,
-      "sha256": "b9fa53ec22eb1ab8d6bf20574841f686073b303bc64805d3bfc37013221a6442",
+      "sha256": "cc5bb2970dbf72c97a207126db5c8252fdae297955d9ca23abd4471f87aef4a5",
       "source_sha256": "5a1d9bc90863a702583ce2f764150fe9b38dff9f0b4d5cfd6e1dd5b41b0674a5"
     },
     {
@@ -51,11 +51,11 @@
       "output": "library/zh/demons.txt",
       "translator": "娄自良",
       "language": "简体中文",
-      "bytes": 1469148,
-      "characters": 498147,
+      "bytes": 1469164,
+      "characters": 498154,
       "name_mentions": 3527,
       "entities_matched": 11,
-      "sha256": "22c1e4a91a6b426bb573b6a342c4e42beb3b859777ef2035cb7477156e63288c",
+      "sha256": "d3ce9ea1a9a1a1527bb7ba8e3146fa3c9e97f67d4aa2de41cb4b516a560c4032",
       "source_sha256": "ff058a8b5ca68a778348f80f45711576531586efe0c0488c32a8fa7f91e1ba4d"
     },
     {
@@ -65,18 +65,18 @@
       "output": "library/zh/the-house-of-the-dead.txt",
       "translator": "娄自良",
       "language": "简体中文",
-      "bytes": 639025,
-      "characters": 215349,
+      "bytes": 639041,
+      "characters": 215356,
       "name_mentions": 234,
       "entities_matched": 6,
-      "sha256": "6db5dd132d7c3a394b6fe9cc50871672826d5e703ae6b32f79e444e4d3871afc",
+      "sha256": "61d08ec346e6b897f73e2f2af7fa080b748092e18145e948937fc36d73e05959",
       "source_sha256": "c768c4d3497da5b30596ae831dc56c12d06b6750175c8ce3bf587850e6e86c53"
     }
   ],
   "bundle": {
-    "output": "library/raskol-dostoevsky-zh-5.zip",
-    "bytes": 2865023,
-    "sha256": "a5b48d9c761d362ae2f241254ec1cb39b319b0e6841c971703f7c5ef35f947eb",
+    "output": "library/陀氏轻读-中文五部经典.zip",
+    "bytes": 2865027,
+    "sha256": "2650c15a92b9d95ca26f74ddee1ca8ada9a39dab8e36bcbf79a538a0847925e5",
     "book_count": 5
   }
 }

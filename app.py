@@ -1,4 +1,4 @@
-"""Raskol — ready-to-read Chinese Dostoevsky editions and a secondary TXT tool."""
+"""陀氏轻读 · Raskol — ready-to-read Chinese Dostoevsky editions."""
 from __future__ import annotations
 
 import json
@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent
 LEGACY_PATH = ROOT / "data" / "books.json"
 
 st.set_page_config(
-    page_title="Raskol · 俄国小说人名减负计划",
+    page_title="陀氏轻读 · Raskol",
     page_icon="Р",
     layout="wide",
 )
@@ -104,9 +104,9 @@ manifest_by_slug = {book["slug"]: book for book in manifest.get("books", [])}
 
 st.markdown(
     """
-    <div class="raskol-kicker">Raskol / 中文阅读版</div>
+    <div class="raskol-kicker">陀氏轻读 / Raskol</div>
     <div class="raskol-hero">
-      <h1>名字简单一点，<br>陀氏仍然复杂。</h1>
+      <h1>人名轻一点，<br>陀氏仍然复杂。</h1>
       <p>把全名、父称、昵称和旧式转写统一成一个稳定称呼。先提供五本已经处理好的 TXT；
       上传工具留在后面，给你自己的版本使用。</p>
     </div>
@@ -131,7 +131,7 @@ with library_tab:
         st.download_button(
             "一次下载五本中文 TXT（ZIP）",
             data=bundle_path.read_bytes(),
-            file_name="Raskol-陀思妥耶夫斯基中文阅读版-五本.zip",
+            file_name="陀氏轻读-中文五部经典.zip",
             mime="application/zip",
             type="primary",
             width="stretch",
@@ -165,7 +165,7 @@ with library_tab:
             st.download_button(
                 f"下载《{book['title_zh']}》中文 TXT",
                 data=output_path.read_bytes(),
-                file_name=f"{book['title_zh']}-Raskol阅读版.txt",
+                file_name=f"《{book['title_zh']}》-陀氏轻读版.txt",
                 mime="text/plain; charset=utf-8",
                 type="primary",
                 width="stretch",
@@ -255,7 +255,7 @@ with tool_tab:
             st.download_button(
                 "下载处理结果",
                 data=result["text"].encode("utf-8"),
-                file_name=f"{Path(uploaded.name).stem}-raskol.txt",
+                file_name=f"{Path(uploaded.name).stem}-陀氏轻读版.txt",
                 mime="text/plain; charset=utf-8",
                 width="stretch",
             )
@@ -263,7 +263,7 @@ with tool_tab:
 with method_tab:
     st.subheader("这不是翻译，也不是摘要")
     st.write(
-        "Raskol 只把同一人物在原文里的全名、父称、昵称和旧式拼写映射到一个稳定称呼。"
+        "陀氏轻读只把同一人物在原文里的全名、父称、昵称和旧式拼写映射到一个稳定称呼。"
         "替换采用最长优先、单次扫描，并为拉丁姓名增加词边界，避免把 `Ivan` 错换进 "
         "`Ivanovitch`。含义、段落与叙事顺序不做改写。"
     )
