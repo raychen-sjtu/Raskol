@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "description": "五部中文经典译本的人名统一阅读版。",
+  "books": [
+    {
+      "slug": "crime-and-punishment",
+      "title": "Crime and Punishment",
+      "title_zh": "罪与罚",
+      "year": 1866,
+      "summary_zh": "一个关于越界、罪感与重新成为人的故事。罗佳、罗季昂和拉斯柯尔尼科夫在这里统一为同一个称呼。",
+      "output": "library/zh/crime-and-punishment.txt",
+      "source": {
+        "provider": "上海译文出版社中文九卷合集",
+        "url": "https://url89.ctfile.com/f/31084289-1375510720-d03973?p=8866",
+        "index_url": "https://github.com/jbiaojerry/ebook-treasure-chest/blob/main/md/%E6%96%87%E5%AD%A6.md",
+        "translator": "岳麟",
+        "language": "简体中文",
+        "edition_title": "罪与罚",
+        "isbn": "9787532763702"
+      },
+      "entities": [
+        {"id": "raskolnikov", "canonical": "拉斯柯尔尼科夫", "full_name": "罗季昂·罗曼内奇·拉斯柯尔尼科夫", "aliases": ["罗季昂·罗曼内奇·拉斯柯尔尼科夫", "罗季昂·罗曼内奇", "罗佳"], "variants_other_editions": ["罗季昂·罗曼诺维奇·拉斯柯尔尼科夫", "罗季昂·罗曼诺维奇", "拉斯科利尼科夫"]},
+        {"id": "sonya", "canonical": "索尼雅", "full_name": "索菲雅·谢苗诺夫娜·马尔美拉多娃", "aliases": ["索菲雅·谢苗诺夫娜·马尔美拉多娃", "索菲雅·谢苗诺夫娜", "索菲雅", "索涅奇卡"], "variants_other_editions": ["索菲娅·谢苗诺夫娜·马尔美拉多娃", "索菲娅·谢苗诺夫娜", "索菲娅", "索尼娅"]},
+        {"id": "dunya", "canonical": "杜尼雅", "full_name": "阿夫多季雅·罗曼诺夫娜·拉斯柯尔尼科娃", "aliases": ["阿夫多季雅·罗曼诺夫娜·拉斯柯尔尼科娃", "阿夫多季雅·罗曼诺夫娜", "杜涅奇卡"], "variants_other_editions": ["阿夫多季娅·罗曼诺夫娜·拉斯柯尔尼科娃", "阿夫多季娅·罗曼诺夫娜", "杜尼亚", "杜涅奇卡"]},
+        {"id": "razumikhin", "canonical": "拉祖米兴", "full_name": "德米特里·普罗柯菲依奇·拉祖米兴", "aliases": ["德米特里·普罗柯菲依奇·拉祖米兴", "德米特里·普罗柯菲依奇"], "variants_other_editions": ["拉祖米欣", "弗拉祖米欣"]},
+        {"id": "porfiry", "canonical": "波尔菲里", "full_name": "波尔菲里·彼得罗维奇", "aliases": ["波尔菲里·彼得罗维奇"]},
+        {"id": "svidrigailov", "canonical": "斯维德里加依洛夫", "full_name": "阿尔卡奇·伊凡诺维奇·斯维德里加依洛夫", "aliases": ["阿尔卡奇·伊凡诺维奇·斯维德里加依洛夫", "阿尔卡奇·伊凡诺维奇"], "variants_other_editions": ["阿尔卡季·伊万诺维奇·斯维德里盖洛夫", "阿尔卡季·伊万诺维奇", "斯维德里盖洛夫"]},
+        {"id": "luzhin", "canonical": "卢仁", "full_name": "彼得·彼得罗维奇·卢仁", "aliases": ["彼得·彼得罗维奇·卢仁", "彼得·彼得罗维奇"]},
+        {"id": "marmeladov", "canonical": "马尔美拉多夫", "full_name": "谢苗·扎哈罗维奇·马尔美拉多夫", "aliases": ["谢苗·扎哈罗维奇"]},
+        {"id": "alyona", "canonical": "阿廖娜", "full_name": "阿廖娜·伊凡诺夫娜", "aliases": ["阿廖娜·伊凡诺夫娜"]}
+      ]
+    },
+    {
+      "slug": "brothers-karamazov",
+      "title": "The Brothers Karamazov",
+      "title_zh": "卡拉马佐夫兄弟",
+      "year": 1880,
+      "summary_zh": "父亲、三兄弟与一桩命案交织出的终极追问；米嘉、米特里和德米特里等昵称在阅读版中不再来回跳变。",
+      "output": "library/zh/brothers-karamazov.txt",
+      "source": {
+        "provider": "上海译文出版社中文九卷合集",
+        "url": "https://url89.ctfile.com/f/31084289-1375510720-d03973?p=8866",
+        "index_url": "https://github.com/jbiaojerry/ebook-treasure-chest/blob/main/md/%E6%96%87%E5%AD%A6.md",
+        "translator": "荣如德",
+        "language": "简体中文",
+        "edition_title": "卡拉马佐夫兄弟（上、下）",
+        "isbn": "9787532763696"
+      },
+      "entities": [
+        {"id": "fyodor-karamazov", "canonical": "费奥多尔·卡拉马佐夫", "full_name": "费奥多尔·巴甫洛维奇·卡拉马佐夫", "aliases": ["费奥多尔·巴甫洛维奇·卡拉马佐夫", "费奥多尔·巴甫洛维奇", "老卡拉马佐夫"]},
+        {"id": "dmitri", "canonical": "德米特里", "full_name": "德米特里·费奥多罗维奇·卡拉马佐夫", "aliases": ["德米特里·费奥多罗维奇·卡拉马佐夫", "德米特里·费奥多罗维奇", "米特里", "米嘉", "米剑卡"]},
+        {"id": "ivan", "canonical": "伊万", "full_name": "伊万·费奥多罗维奇·卡拉马佐夫", "aliases": ["伊万·费奥多罗维奇·卡拉马佐夫", "伊万·费奥多罗维奇"]},
+        {"id": "alyosha", "canonical": "阿辽沙", "full_name": "阿列克塞·费奥多罗维奇·卡拉马佐夫", "aliases": ["阿列克塞·费奥多罗维奇·卡拉马佐夫", "阿列克塞·费奥多罗维奇", "阿列克塞", "阿辽什卡"], "variants_other_editions": ["阿廖沙", "阿廖什卡"]},
+        {"id": "smerdyakov", "canonical": "斯乜尔加科夫", "full_name": "帕维尔·费奥多罗维奇·斯乜尔加科夫", "aliases": ["帕维尔·费奥多罗维奇·斯乜尔加科夫"], "variants_other_editions": ["斯梅尔佳科夫"]},
+        {"id": "grushenka", "canonical": "格露莘卡", "full_name": "阿格拉菲娜·亚历山德罗夫娜·斯维特洛娃", "aliases": ["阿格拉菲娜·亚历山德罗夫娜·斯维特洛娃", "阿格拉菲娜·亚历山德罗夫娜", "格露莎"], "variants_other_editions": ["格鲁申卡", "格鲁莎"]},
+        {"id": "katerina", "canonical": "卡捷琳娜", "full_name": "卡捷琳娜·伊万诺夫娜·维尔霍夫策娃", "aliases": ["卡捷琳娜·伊万诺夫娜·维尔霍夫策娃", "卡捷琳娜·伊万诺夫娜", "卡嘉", "卡笺卡"]},
+        {"id": "zosima", "canonical": "佐西马", "full_name": "佐西马神父", "aliases": ["佐西马神父"]},
+        {"id": "lise", "canonical": "莉兹", "full_name": "莉扎（霍赫拉科娃之女）", "aliases": ["莉扎"]}
+      ]
+    },
+    {
+      "slug": "the-idiot",
+      "title": "The Idiot",
+      "title_zh": "白痴",
+      "year": 1869,
+      "summary_zh": "梅诗金公爵带着近乎不设防的善意闯入彼得堡社交场，所有人的欲望因此显形。",
+      "output": "library/zh/the-idiot.txt",
+      "source": {
+        "provider": "上海译文出版社中文九卷合集",
+        "url": "https://url89.ctfile.com/f/31084289-1375510720-d03973?p=8866",
+        "index_url": "https://github.com/jbiaojerry/ebook-treasure-chest/blob/main/md/%E6%96%87%E5%AD%A6.md",
+        "translator": "荣如德",
+        "language": "简体中文",
+        "edition_title": "白痴",
+        "isbn": "9787532772636"
+      },
+      "entities": [
+        {"id": "myshkin", "canonical": "梅诗金", "full_name": "列夫·尼古拉耶维奇·梅诗金公爵", "aliases": ["列夫·尼古拉耶维奇·梅诗金公爵", "列夫·尼古拉耶维奇·梅诗金", "列夫·尼古拉耶维奇公爵", "列夫·尼古拉耶维奇", "梅诗金公爵"], "variants_other_editions": ["梅什金公爵", "梅什金"]},
+        {"id": "rogozhin", "canonical": "罗果仁", "full_name": "巴尔菲昂·谢苗诺维奇·罗果仁", "aliases": ["巴尔菲昂·谢苗诺维奇", "巴尔菲昂·罗果仁", "巴尔菲昂"], "variants_other_editions": ["帕尔芬·谢苗诺维奇·罗戈任", "帕尔芬·谢苗诺维奇", "罗戈任", "帕尔芬"]},
+        {"id": "nastasya", "canonical": "娜斯塔霞", "full_name": "娜斯塔霞·菲立波夫娜·巴拉什科娃", "aliases": ["娜斯塔霞·菲立波夫娜·巴拉什科娃", "娜斯塔霞·菲立波夫娜"]},
+        {"id": "aglaya", "canonical": "阿格拉雅", "full_name": "阿格拉雅·伊万诺夫娜", "aliases": ["阿格拉雅·伊万诺夫娜"]},
+        {"id": "yepanchin", "canonical": "叶班钦将军", "full_name": "伊万·费奥多罗维奇·叶班钦", "aliases": ["伊万·费奥多罗维奇·叶班钦", "叶班钦"], "variants_other_editions": ["叶潘钦将军", "叶潘钦"]},
+        {"id": "ganya", "canonical": "加尼亚", "full_name": "加甫里拉·阿尔达里昂诺维奇·伊沃尔京", "aliases": ["加甫里拉·阿尔达里昂诺维奇·伊沃尔京", "加甫里拉·阿尔达里昂诺维奇", "加甫里拉·伊沃尔京"]},
+        {"id": "lebedev", "canonical": "列别杰夫", "full_name": "列别杰夫", "aliases": []},
+        {"id": "ippolit", "canonical": "伊波利特", "full_name": "伊波利特", "aliases": []},
+        {"id": "yevgeny", "canonical": "叶甫盖尼", "full_name": "叶甫盖尼·巴甫洛维奇·拉多姆斯基", "aliases": ["叶甫盖尼·巴甫洛维奇·拉多姆斯基", "叶甫盖尼·巴甫洛维奇"]}
+      ]
+    },
+    {
+      "slug": "demons",
+      "title": "Demons",
+      "title_zh": "群魔",
+      "year": 1872,
+      "summary_zh": "一座省城被观念、阴谋与虚无主义逐步点燃。底本书名为《鬼》，这里沿用更常见的作品名《群魔》。",
+      "output": "library/zh/demons.txt",
+      "source": {
+        "provider": "上海译文出版社中文九卷合集",
+        "url": "https://url89.ctfile.com/f/31084289-1375510720-d03973?p=8866",
+        "index_url": "https://github.com/jbiaojerry/ebook-treasure-chest/blob/main/md/%E6%96%87%E5%AD%A6.md",
+        "translator": "娄自良",
+        "language": "简体中文",
+        "edition_title": "鬼",
+        "isbn": "9787532772636"
+      },
+      "entities": [
+        {"id": "stavrogin", "canonical": "斯塔夫罗金", "full_name": "尼古拉·弗谢沃洛多维奇·斯塔夫罗金", "aliases": ["尼古拉·弗谢沃洛多维奇·斯塔夫罗金", "尼古拉·弗谢沃洛多维奇", "尼古连卡"]},
+        {"id": "pyotr-verkhovensky", "canonical": "彼得·韦尔霍文斯基", "full_name": "彼得·斯捷潘诺维奇·韦尔霍文斯基", "aliases": ["彼得·斯捷潘诺维奇·韦尔霍文斯基", "彼得·斯捷潘诺维奇", "彼得鲁沙"]},
+        {"id": "stepan-verkhovensky", "canonical": "斯捷潘·韦尔霍文斯基", "full_name": "斯捷潘·特罗菲莫维奇·韦尔霍文斯基", "aliases": ["斯捷潘·特罗菲莫维奇·韦尔霍文斯基", "斯捷潘·特罗菲莫维奇"]},
+        {"id": "varvara", "canonical": "瓦尔瓦拉", "full_name": "瓦尔瓦拉·彼特罗夫娜·斯塔夫罗金娜", "aliases": ["瓦尔瓦拉·彼特罗夫娜·斯塔夫罗金娜", "瓦尔瓦拉·彼特罗夫娜"]},
+        {"id": "shatov", "canonical": "沙托夫", "full_name": "伊万·沙托夫", "aliases": ["伊万·沙托夫", "沙图什卡"]},
+        {"id": "kirillov", "canonical": "基里洛夫", "full_name": "阿列克谢·基里洛夫", "aliases": ["阿列克谢·基里洛夫"]},
+        {"id": "liza", "canonical": "莉莎", "full_name": "莉莎维塔·尼古拉耶夫娜·图申娜", "aliases": ["莉莎维塔·尼古拉耶夫娜·图申娜", "莉莎维塔·尼古拉耶夫娜", "莉莎维塔", "莉兹"]},
+        {"id": "marya-lebyadkina", "canonical": "玛丽娅·列比亚德金娜", "full_name": "玛丽娅·季莫费耶夫娜·列比亚德金娜", "aliases": ["玛丽娅·季莫费耶夫娜·列比亚德金娜", "玛丽娅·季莫费耶夫娜", "列比亚德金娜"]},
+        {"id": "marya-shatova", "canonical": "玛丽娅·沙托娃", "full_name": "玛丽娅·伊格纳捷夫娜·沙托娃", "aliases": ["玛丽娅·伊格纳捷夫娜"]},
+        {"id": "dasha", "canonical": "达莎", "full_name": "达丽娅·帕夫洛夫娜·沙托娃", "aliases": ["达丽娅·帕夫洛夫娜", "达丽娅", "达什卡", "达申卡"]},
+        {"id": "lebyadkin", "canonical": "列比亚德金", "full_name": "伊格纳特·列比亚德金", "aliases": ["伊格纳特·列比亚德金"]}
+      ]
+    },
+    {
+      "slug": "the-house-of-the-dead",
+      "title": "Notes from a Dead House",
+      "title_zh": "死屋手记",
+      "year": 1862,
+      "summary_zh": "以西伯利亚苦役生活为底色的纪实性小说；在厚重长篇之外，它也是理解陀氏后期作品的一把钥匙。",
+      "output": "library/zh/the-house-of-the-dead.txt",
+      "source": {
+        "provider": "上海译文出版社中文九卷合集",
+        "url": "https://url89.ctfile.com/f/31084289-1375510720-d03973?p=8866",
+        "index_url": "https://github.com/jbiaojerry/ebook-treasure-chest/blob/main/md/%E6%96%87%E5%AD%A6.md",
+        "translator": "娄自良",
+        "language": "简体中文",
+        "edition_title": "死屋手记",
+        "isbn": "9787532764617"
+      },
+      "entities": [
+        {"id": "goryanchikov", "canonical": "戈梁奇科夫", "full_name": "亚历山大·彼得罗维奇·戈梁奇科夫", "aliases": ["亚历山大·彼得罗维奇·戈梁奇科夫", "亚历山大·彼得罗维奇"]},
+        {"id": "akim-akimych", "canonical": "阿基姆", "full_name": "阿基姆·阿基梅奇", "aliases": ["阿基姆·阿基梅奇"]},
+        {"id": "aley", "canonical": "阿列伊", "full_name": "阿列伊", "aliases": []},
+        {"id": "petrov", "canonical": "彼得罗夫", "full_name": "彼得罗夫", "aliases": []},
+        {"id": "isai-fomich", "canonical": "伊赛", "full_name": "伊赛·福米奇·布姆施泰因", "aliases": ["伊赛·福米奇·布姆施泰因", "伊赛·福米奇", "伊赛·布姆施泰因"]},
+        {"id": "sushilov", "canonical": "苏希洛夫", "full_name": "苏希洛夫", "aliases": []}
+      ]
+    }
+  ]
+}

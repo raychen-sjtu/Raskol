@@ -49,7 +49,11 @@ def load_mapping_from_file(path: Path | str) -> dict[str, list[str]]:
     return {}
 
 
-def build_variant_to_std(mapping: dict[str, list[str]]) -> dict[str, str]:
+def build_variant_to_std(
+    mapping: dict[str, list[str]],
+    *,
+    strict: bool = False,
+) -> dict[str, str]:
     """
     由「标准ID -> 变体列表」反查得到「变体 -> 标准ID」。
     同一变体若属于多个标准ID，以首次出现的为准（通常应保证变体不重复）。
@@ -61,9 +65,17 @@ def build_variant_to_std(mapping: dict[str, list[str]]) -> dict[str, str]:
         {"罗佳": "【男主·罗佳】", "拉斯柯尔尼科夫": "【男主·罗佳】", ...}
     """
     variant_to_std: dict[str, str] = {}
+    conflicts: list[str] = []
     for std_id, variants in mapping.items():
         for v in variants:
             v = v.strip()
-            if v and v not in variant_to_std:
-                variant_to_std[v] = std_id
+            if not v:
+                continue
+            owner = variant_to_std.get(v)
+            if owner is not None and owner != std_id:
+                conflicts.append(f"{v!r}: {owner!r} / {std_id!r}")
+                continue
+            variant_to_std[v] = std_id
+    if strict and conflicts:
+        raise ValueError("名称变体同时属于多个人物：\n" + "\n".join(conflicts))
     return variant_to_std

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "language": "zh-CN",
+  "books": [
+    {
+      "slug": "crime-and-punishment",
+      "title": "Crime and Punishment",
+      "title_zh": "罪与罚",
+      "output": "library/zh/crime-and-punishment.txt",
+      "translator": "岳麟",
+      "language": "简体中文",
+      "bytes": 1192912,
+      "characters": 404341,
+      "name_mentions": 3102,
+      "entities_matched": 9,
+      "sha256": "cf5effd4490187db334123bdaa921abd8e4a3b4768a4371e6e9ddd34d96cd7b5",
+      "source_sha256": "43466e0624c79d99b0475433071dfa1c2a047f22b5dcdba7892a31e847063a97"
+    },
+    {
+      "slug": "brothers-karamazov",
+      "title": "The Brothers Karamazov",
+      "title_zh": "卡拉马佐夫兄弟",
+      "output": "library/zh/brothers-karamazov.txt",
+      "translator": "荣如德",
+      "language": "简体中文",
+      "bytes": 2037999,
+      "characters": 690319,
+      "name_mentions": 5818,
+      "entities_matched": 9,
+      "sha256": "625194b1d740a30b8cf7edff3670ece462b79e8e8c4557641f43fe2e5e73d943",
+      "source_sha256": "34fc1ad5fb4544bb22cc9a357500a993e05eb2000bc22ff985ad9a27fc858198"
+    },
+    {
+      "slug": "the-idiot",
+      "title": "The Idiot",
+      "title_zh": "白痴",
+      "output": "library/zh/the-idiot.txt",
+      "translator": "荣如德",
+      "language": "简体中文",
+      "bytes": 1458666,
+      "characters": 494612,
+      "name_mentions": 3152,
+      "entities_matched": 9,
+      "sha256": "b9fa53ec22eb1ab8d6bf20574841f686073b303bc64805d3bfc37013221a6442",
+      "source_sha256": "5a1d9bc90863a702583ce2f764150fe9b38dff9f0b4d5cfd6e1dd5b41b0674a5"
+    },
+    {
+      "slug": "demons",
+      "title": "Demons",
+      "title_zh": "群魔",
+      "output": "library/zh/demons.txt",
+      "translator": "娄自良",
+      "language": "简体中文",
+      "bytes": 1469148,
+      "characters": 498147,
+      "name_mentions": 3527,
+      "entities_matched": 11,
+      "sha256": "22c1e4a91a6b426bb573b6a342c4e42beb3b859777ef2035cb7477156e63288c",
+      "source_sha256": "ff058a8b5ca68a778348f80f45711576531586efe0c0488c32a8fa7f91e1ba4d"
+    },
+    {
+      "slug": "the-house-of-the-dead",
+      "title": "Notes from a Dead House",
+      "title_zh": "死屋手记",
+      "output": "library/zh/the-house-of-the-dead.txt",
+      "translator": "娄自良",
+      "language": "简体中文",
+      "bytes": 639025,
+      "characters": 215349,
+      "name_mentions": 234,
+      "entities_matched": 6,
+      "sha256": "6db5dd132d7c3a394b6fe9cc50871672826d5e703ae6b32f79e444e4d3871afc",
+      "source_sha256": "c768c4d3497da5b30596ae831dc56c12d06b6750175c8ce3bf587850e6e86c53"
+    }
+  ],
+  "bundle": {
+    "output": "library/raskol-dostoevsky-zh-5.zip",
+    "bytes": 2865023,
+    "sha256": "a5b48d9c761d362ae2f241254ec1cb39b319b0e6841c971703f7c5ef35f947eb",
+    "book_count": 5
+  }
+}

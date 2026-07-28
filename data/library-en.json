@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "description": "Five public-domain reader editions with character names canonicalized for easier reading.",
+  "books": [
+    {
+      "slug": "crime-and-punishment",
+      "title": "Crime and Punishment",
+      "title_zh": "罪与罚",
+      "year": 1866,
+      "summary_zh": "一个关于越界、罪感与重新成为人的故事，也是最适合体验“俄国人名减负”的入口。",
+      "output": "library/crime-and-punishment.txt",
+      "source": {
+        "provider": "Project Gutenberg",
+        "ebook_id": 2554,
+        "url": "https://www.gutenberg.org/ebooks/2554",
+        "txt_url": "https://www.gutenberg.org/cache/epub/2554/pg2554.txt",
+        "translator": "Constance Garnett",
+        "language": "English",
+        "rights": "Public domain in the USA"
+      },
+      "entities": [
+        {"id": "raskolnikov", "canonical": "Raskolnikov", "full_name": "Rodion Romanovich Raskolnikov", "aliases": ["Rodion Romanovitch Raskolnikov", "Rodion Romanovitch", "Rodya"]},
+        {"id": "sonya", "canonical": "Sonya", "full_name": "Sofya Semyonovna Marmeladova", "aliases": ["Sonia", "Sofya Semyonovna", "Sofya Semyonovna Marmeladov"]},
+        {"id": "dunya", "canonical": "Dunya", "full_name": "Avdotya Romanovna Raskolnikova", "aliases": ["Dounia", "Avdotya Romanovna", "Avdotya Romanovna Raskolnikov"]},
+        {"id": "razumikhin", "canonical": "Razumikhin", "full_name": "Dmitri Prokofych Razumikhin", "aliases": ["Razumihin", "Dmitri Prokofitch", "Dmitri Prokofitch Razumihin"]},
+        {"id": "porfiry", "canonical": "Porfiry", "full_name": "Porfiry Petrovich", "aliases": ["Porfiry Petrovitch"]},
+        {"id": "svidrigailov", "canonical": "Svidrigailov", "full_name": "Arkady Ivanovich Svidrigailov", "aliases": ["Svidrigaïlov", "Arkady Ivanovitch", "Arkady Ivanovitch Svidrigaïlov"]},
+        {"id": "luzhin", "canonical": "Luzhin", "full_name": "Pyotr Petrovich Luzhin", "aliases": ["Pyotr Petrovitch", "Pyotr Petrovitch Luzhin"]},
+        {"id": "marmeladov", "canonical": "Marmeladov", "full_name": "Semyon Zakharovich Marmeladov", "aliases": ["Semyon Zaharovitch", "Semyon Zaharovitch Marmeladov"]},
+        {"id": "alyona", "canonical": "Alyona", "full_name": "Alyona Ivanovna", "aliases": ["Alyona Ivanovna"]},
+        {"id": "katerina", "canonical": "Katerina", "full_name": "Katerina Ivanovna Marmeladova", "aliases": ["Katerina Ivanovna"]},
+        {"id": "pulcheria", "canonical": "Pulcheria", "full_name": "Pulcheria Alexandrovna Raskolnikova", "aliases": ["Pulcheria Alexandrovna"]}
+      ]
+    },
+    {
+      "slug": "brothers-karamazov",
+      "title": "The Brothers Karamazov",
+      "title_zh": "卡拉马佐夫兄弟",
+      "year": 1880,
+      "summary_zh": "父亲、三兄弟与一桩命案交织出的终极追问；亲昵称呼最多，也是统一人名后收益最大的一本。",
+      "output": "library/brothers-karamazov.txt",
+      "source": {
+        "provider": "Project Gutenberg",
+        "ebook_id": 28054,
+        "url": "https://www.gutenberg.org/ebooks/28054",
+        "txt_url": "https://www.gutenberg.org/cache/epub/28054/pg28054.txt",
+        "translator": "Constance Garnett",
+        "language": "English",
+        "rights": "Public domain in the USA"
+      },
+      "entities": [
+        {"id": "fyodor-karamazov", "canonical": "Fyodor Karamazov", "full_name": "Fyodor Pavlovich Karamazov", "aliases": ["Fyodor Pavlovitch", "Fyodor Pavlovitch Karamazov", "old Karamazov"]},
+        {"id": "dmitri", "canonical": "Dmitri", "full_name": "Dmitri Fyodorovich Karamazov", "aliases": ["Dmitri Fyodorovitch", "Dmitri Fyodorovitch Karamazov", "Mitya", "Mitenka"]},
+        {"id": "ivan", "canonical": "Ivan", "full_name": "Ivan Fyodorovich Karamazov", "aliases": ["Ivan Fyodorovitch", "Ivan Fyodorovitch Karamazov"]},
+        {"id": "alyosha", "canonical": "Alyosha", "full_name": "Alexei Fyodorovich Karamazov", "aliases": ["Alexey", "Alexey Fyodorovitch", "Alexey Fyodorovitch Karamazov", "Alyoshka"]},
+        {"id": "smerdyakov", "canonical": "Smerdyakov", "full_name": "Pavel Fyodorovich Smerdyakov", "aliases": ["Pavel Fyodorovitch", "Pavel Fyodorovitch Smerdyakov"]},
+        {"id": "grushenka", "canonical": "Grushenka", "full_name": "Agrafena Alexandrovna Svetlova", "aliases": ["Agrafena Alexandrovna", "Grusha"]},
+        {"id": "katerina", "canonical": "Katerina", "full_name": "Katerina Ivanovna Verkhovtseva", "aliases": ["Katerina Ivanovna", "Katya"]},
+        {"id": "zosima", "canonical": "Zosima", "full_name": "Elder Zosima", "aliases": ["Zossima", "Father Zossima"]},
+        {"id": "lise", "canonical": "Lise", "full_name": "Lise Khokhlakova", "aliases": ["Lise Hohlakov"]}
+      ]
+    },
+    {
+      "slug": "the-idiot",
+      "title": "The Idiot",
+      "title_zh": "白痴",
+      "year": 1869,
+      "summary_zh": "梅什金公爵带着近乎不设防的善意闯入彼得堡社交场，所有人的欲望因此显形。",
+      "output": "library/the-idiot.txt",
+      "source": {
+        "provider": "Project Gutenberg",
+        "ebook_id": 2638,
+        "url": "https://www.gutenberg.org/ebooks/2638",
+        "txt_url": "https://www.gutenberg.org/cache/epub/2638/pg2638.txt",
+        "translator": "Eva Martin",
+        "language": "English",
+        "rights": "Public domain in the USA"
+      },
+      "entities": [
+        {"id": "myshkin", "canonical": "Myshkin", "full_name": "Prince Lev Nikolayevich Myshkin", "aliases": ["Prince Muishkin", "Muishkin", "Lef Nicolaievitch", "Prince Lef Nicolaievitch Muishkin"]},
+        {"id": "rogozhin", "canonical": "Rogozhin", "full_name": "Parfyon Semyonovich Rogozhin", "aliases": ["Rogojin", "Parfen", "Parfen Rogojin", "Parfen Semeonovitch"]},
+        {"id": "nastasya", "canonical": "Nastasya", "full_name": "Nastasya Filippovna Barashkova", "aliases": ["Nastasia", "Nastasia Philipovna", "Nastasia Philipovna Barashkoff"]},
+        {"id": "aglaya", "canonical": "Aglaya", "full_name": "Aglaya Ivanovna Yepanchina", "aliases": ["Aglaya Ivanovna", "Aglaya Ivanovna Epanchin"]},
+        {"id": "ganya", "canonical": "Ganya", "full_name": "Gavrila Ardalionovich Ivolgin", "aliases": ["Gania", "Gavrila Ardalionovitch", "Gavrila Ardalionovitch Ivolgin"]},
+        {"id": "yepanchin", "canonical": "General Yepanchin", "full_name": "General Ivan Fyodorovich Yepanchin", "aliases": ["General Epanchin", "Ivan Fedorovitch", "Ivan Fedorovitch Epanchin", "General Ivan Fedorovitch Epanchin"]},
+        {"id": "lebedev", "canonical": "Lebedev", "full_name": "Lukyan Timofeyevich Lebedev", "aliases": ["Lebedeff", "Lukian Timofeyovitch"]},
+        {"id": "ippolit", "canonical": "Ippolit", "full_name": "Ippolit Terentyev", "aliases": ["Hippolyte"]},
+        {"id": "yevgeny", "canonical": "Yevgeny", "full_name": "Yevgeny Pavlovich Radomsky", "aliases": ["Evgenie", "Evgenie Pavlovitch", "Evgenie Pavlovitch Radomski"]}
+      ]
+    },
+    {
+      "slug": "demons",
+      "title": "Demons",
+      "title_zh": "群魔",
+      "year": 1872,
+      "summary_zh": "一座省城被观念、阴谋与虚无主义逐步点燃；双重姓氏与父称的混乱在这一部尤其明显。",
+      "output": "library/demons.txt",
+      "source": {
+        "provider": "Project Gutenberg",
+        "ebook_id": 8117,
+        "url": "https://www.gutenberg.org/ebooks/8117",
+        "txt_url": "https://www.gutenberg.org/cache/epub/8117/pg8117.txt",
+        "translator": "Constance Garnett",
+        "language": "English",
+        "rights": "Public domain in the USA"
+      },
+      "entities": [
+        {"id": "stavrogin", "canonical": "Stavrogin", "full_name": "Nikolai Vsevolodovich Stavrogin", "aliases": ["Nikolay", "Nikolay Stavrogin", "Nikolay Vsyevolodovitch"]},
+        {"id": "pyotr-verkhovensky", "canonical": "Pyotr Verkhovensky", "full_name": "Pyotr Stepanovich Verkhovensky", "aliases": ["Pyotr Stepanovitch", "Pyotr Verhovensky", "Pyotr Stepanovitch Verhovensky"]},
+        {"id": "stepan-verkhovensky", "canonical": "Stepan Verkhovensky", "full_name": "Stepan Trofimovich Verkhovensky", "aliases": ["Stepan Trofimovitch", "Stepan Trofimovitch Verhovensky"]},
+        {"id": "varvara", "canonical": "Varvara", "full_name": "Varvara Petrovna Stavrogina", "aliases": ["Varvara Petrovna", "Varvara Petrovna Stavrogin"]},
+        {"id": "shatov", "canonical": "Shatov", "full_name": "Ivan Pavlovich Shatov", "aliases": ["Ivan Pavlovitch Shatov"]},
+        {"id": "kirillov", "canonical": "Kirillov", "full_name": "Alexei Nilych Kirillov", "aliases": ["Alexey Nilyitch", "Alexey Nilyitch Kirillov"]},
+        {"id": "liza", "canonical": "Liza", "full_name": "Lizaveta Nikolaevna Tushina", "aliases": ["Lizaveta Nikolaevna"]},
+        {"id": "marya-lebyadkina", "canonical": "Marya Lebyadkina", "full_name": "Marya Timofeyevna Lebyadkina", "aliases": ["Marya Timofyevna", "Marya Timofyevna Lebyadkin"]},
+        {"id": "marie-shatova", "canonical": "Marie Shatova", "full_name": "Marya Ignatyevna Shatova", "aliases": ["Marie", "Madame Shatov", "Marya Ignatyevna"]},
+        {"id": "dasha", "canonical": "Dasha", "full_name": "Darya Pavlovna Shatova", "aliases": ["Darya Pavlovna"]},
+        {"id": "lebyadkin", "canonical": "Captain Lebyadkin", "full_name": "Captain Ignat Lebyadkin", "aliases": ["Lebyadkin", "Captain Lebyadkin"]}
+      ]
+    },
+    {
+      "slug": "notes-from-underground",
+      "title": "Notes from the Underground",
+      "title_zh": "地下室手记",
+      "year": 1864,
+      "summary_zh": "一个匿名叙述者对理性、自尊、自由意志与自己的失败生活发起漫长争辩。",
+      "output": "library/notes-from-underground.txt",
+      "source": {
+        "provider": "Project Gutenberg",
+        "ebook_id": 600,
+        "url": "https://www.gutenberg.org/ebooks/600",
+        "txt_url": "https://www.gutenberg.org/cache/epub/600/pg600.txt",
+        "translator": "Constance Garnett",
+        "language": "English",
+        "rights": "Public domain in the USA"
+      },
+      "entities": [
+        {"id": "zverkov", "canonical": "Zverkov", "full_name": "Zverkov", "aliases": []},
+        {"id": "simonov", "canonical": "Simonov", "full_name": "Simonov", "aliases": []},
+        {"id": "liza", "canonical": "Liza", "full_name": "Liza", "aliases": []},
+        {"id": "ferfichkin", "canonical": "Ferfichkin", "full_name": "Ferfichkin", "aliases": ["Ferfitchkin"]},
+        {"id": "trudolyubov", "canonical": "Trudolyubov", "full_name": "Trudolyubov", "aliases": []},
+        {"id": "apollon", "canonical": "Apollon", "full_name": "Apollon", "aliases": []}
+      ]
+    }
+  ]
+}
